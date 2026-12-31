@@ -7,6 +7,15 @@ title: "RSTNA: History"
 
 The Rancho Santa Teresa Neighborhood Association was founded in 2025 holding its first General Meeting in June 2025.  You will find a brief history of our Association below with the most recent activities and events at the top, including links to meeting minutes and other relevant documents.
 
+## General Meeting - Oct 15, 2026
+
+The Bay Area Air District (BAAD) proposal to improve air quality would phase out natural gas water heaters and furnaces and require that new water heaters and furnaces be electric. The BAAD electrification proposal has strong supporters and opponents.  
+ 
+The Rancho Santa Teresa Neighborhood Association (RSTNA) is hosting a meeting that includes speakers with different perspectives. They will provide you with the information you need to understand the proposal, the status of implementation, the on-the-ground experiences of residents, and the resources (including rebates) that are available to you. 
+
+- See the [Full Agenda](../2026-oct-agenda)
+- See the [Minutes](/RSTNA-General-Meeting-October-15-2026/)
+
 ## Dumpster Day - Sep 26, 2026
 
 Councilmember George Casey, RSTNA, and STBNA sponsored a Dumpster Day for the local community from 9-noon. 
