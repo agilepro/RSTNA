@@ -34,3 +34,11 @@ We also compiled a list of government contacts for those officials who are respo
 * [Rob Bonta, Attorney General](https://oag.ca.gov/about)
 
 If you are interested in local neighborhood issues and advocating, please contact us at ranchostna@gmail.com. Attention of Community Action Committee.
+
+## Photos in Action
+
+![](/Community-Action-1.png)
+
+![](/Community-Action-2.png)
+
+![](/Community-Action-3.png)
